@@ -1,0 +1,10 @@
+<h1><%= @event.title %></h1>
+<p><%= @event.starts_at&.to_fs(:long) %></p>
+<% if @event.image_url.present? %>
+  <img src="<%= @event.image_url %>" alt="<%= @event.title %>">
+<% end %>
+<p><%= @event.description %></p>
+
+<%= render "vote_panel", event: @event, tally: @tally %>
+
+<%= link_to "Back to events", events_path %>

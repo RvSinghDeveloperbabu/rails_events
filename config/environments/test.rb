@@ -50,4 +50,23 @@ Rails.application.configure do
 
   # Raise error when a before_action's only/except options reference missing actions.
   config.action_controller.raise_on_missing_callback_actions = true
+
+  # Headless Chrome (via Cuprite/Ferrum) fails page loads with
+  # net::ERR_NAME_NOT_RESOLVED when a response carries a `Link: rel=preload`
+  # header - a known headless-Chrome/preload-header interaction. Rails adds
+  # that header automatically for stylesheet_link_tag; system specs don't
+  # need it.
+  config.action_view.preload_links_header = false
+
+  # Clerk::Rack::Middleware unconditionally tries a cross-domain "handshake"
+  # redirect to the real Clerk Frontend API on every request without a valid
+  # session. Without real Clerk credentials that redirect URL is malformed,
+  # which breaks every system spec. Specs stub the `clerk` controller helper
+  # directly (spec/support/clerk.rb), so this middleware adds nothing here.
+  config.middleware.delete Clerk::Rack::Middleware
+
+  # Never hit the real Billetto API from specs (Developer's Guide pattern).
+  config.to_prepare do
+    Rails.configuration.billetto = Billetto::FakeAdapter.new
+  end
 end

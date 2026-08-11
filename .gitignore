@@ -34,3 +34,6 @@
 /config/*.key
 
 .env
+
+# macOS Finder metadata
+.DS_Store

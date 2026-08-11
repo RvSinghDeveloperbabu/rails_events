@@ -21,9 +21,23 @@
     <%# Includes all stylesheet files in app/assets/stylesheets %>
     <%= stylesheet_link_tag :app, "data-turbo-track": "reload" %>
     <%= javascript_importmap_tags %>
+
+    <%# Keeps the session JWT refreshed - without it, actions taken a while
+        after sign-in get bounced through a Clerk handshake redirect. %>
+    <%= clerk_js_script_tag %>
   </head>
 
   <body>
+    <nav>
+      <% if clerk.user %>
+        Signed in as <%= current_user_email %>
+        <%# sign-out is client-side only - see clerk_controller.js %>
+        <button data-controller="clerk" data-action="clerk#signOut">Sign out</button>
+      <% else %>
+        <%= link_to "Sign in", clerk.sign_in_url %>
+      <% end %>
+    </nav>
+
     <%= yield %>
   </body>
 </html>

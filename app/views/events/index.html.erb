@@ -1,0 +1,21 @@
+<h1>Events</h1>
+
+<% if @events.any? %>
+  <ul>
+    <% @events.each do |event| %>
+      <%= render "event_card", event: event, tally: @tallies[event.tid] %>
+    <% end %>
+  </ul>
+
+  <p>
+    <% if @page > 1 %>
+      <%= link_to "Previous", events_path(page: @page - 1) %>
+    <% end %>
+    Page <%= @page %> of <%= @total_pages %>
+    <% if @page < @total_pages %>
+      <%= link_to "Next", events_path(page: @page + 1) %>
+    <% end %>
+  </p>
+<% else %>
+  <p>No events yet.</p>
+<% end %>

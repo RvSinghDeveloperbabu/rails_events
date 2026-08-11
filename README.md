@@ -1,24 +1,34 @@
-# README
+# Rails Events
 
-This README would normally document whatever steps are necessary to get the
-application up and running.
+Imports events from Billetto and lets signed-in users like/dislike them.
 
-Things you may want to cover:
+## Requirements
 
-* Ruby version
+- Ruby 4.0.5 (see `.ruby-version`)
+- PostgreSQL - running
+- Redis - running (needed for Sidekiq)
 
-* System dependencies
+## Setup
 
-* Configuration
+```bash
+cp .env.example .env        # fill in BILLETTO_API_KEY/SECRET, CLERK keys
+bundle install
+bin/rails db:prepare
+bin/rails catalog:ingest    # pulls events from Billetto
+```
 
-* Database creation
+## Run (3 terminals)
 
-* Database initialization
+```bash
+redis-server                                # Terminal 1 - skip if already running
+bundle exec sidekiq -C config/sidekiq.yml   # Terminal 2 - Clerk webhook job
+bin/rails server                            # Terminal 3
+```
 
-* How to run the test suite
+Open <http://localhost:3000>.
 
-* Services (job queues, cache servers, search engines, etc.)
+## Tests
 
-* Deployment instructions
-
-* ...
+```bash
+bundle exec rspec
+```

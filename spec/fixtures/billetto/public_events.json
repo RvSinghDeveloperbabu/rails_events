@@ -1,0 +1,89 @@
+{
+  "object": "list",
+  "data": [
+    {
+      "id": "evt_001",
+      "object": "public_event",
+      "state": "published",
+      "title": "Roskilde Festival",
+      "description": "Denmark's largest music festival.",
+      "url": "https://billetto.dk/e/roskilde-festival-evt001?utm_source=Billetto+Advertising&utm_medium=Publisher&utm_campaign=External+Partner",
+      "image_link": "https://billetto.imgix.net/roskilde.jpg",
+      "availability": true,
+      "organizer": { "id": 1, "name": "Roskilde Festival ApS" },
+      "minimum_price": { "amount": "0.0", "currency": "DKK" },
+      "categorisation": { "category": "music", "category_localized": "Musik", "subcategory": null, "subcategory_localized": null },
+      "type": "festival",
+      "location": {
+        "location_name": "Roskilde Festival Grounds, 4000 Roskilde, Danmark",
+        "address_line": "Festivalpladsen",
+        "city": "Roskilde",
+        "postal_code": "4000",
+        "macroregion": "Danmark",
+        "region": "Sjælland",
+        "subregion": "Vestsjælland",
+        "country": "Danmark",
+        "country_code": "DK"
+      },
+      "startdate": "2026-06-27T12:00:00Z",
+      "enddate": "2026-07-02T23:00:00Z",
+      "organization": { "id": 1, "domain": "billetto.dk" }
+    },
+    {
+      "id": "evt_002",
+      "object": "public_event",
+      "state": "published",
+      "title": "Copenhagen Jazz Festival",
+      "description": "A city-wide jazz celebration.",
+      "url": "https://billetto.dk/e/copenhagen-jazz-evt002?utm_source=Billetto+Advertising&utm_medium=Publisher&utm_campaign=External+Partner",
+      "image_link": "https://billetto.imgix.net/jazz.jpg",
+      "availability": true,
+      "organizer": { "id": 2, "name": "Copenhagen Jazz Festival" },
+      "minimum_price": { "amount": "150.0", "currency": "DKK" },
+      "categorisation": { "category": "music", "category_localized": "Musik", "subcategory": "jazz", "subcategory_localized": "Jazz" },
+      "type": "concert",
+      "location": {
+        "location_name": "Various venues, 1000 Copenhagen, Danmark",
+        "address_line": null,
+        "city": "Copenhagen",
+        "postal_code": "1000",
+        "macroregion": "Danmark",
+        "region": "Hovedstaden",
+        "subregion": "Byen København",
+        "country": "Danmark",
+        "country_code": "DK"
+      },
+      "startdate": "2026-07-03T18:00:00Z",
+      "enddate": "2026-07-12T23:00:00Z",
+      "organization": { "id": 1, "domain": "billetto.dk" }
+    },
+    {
+      "id": "evt_003",
+      "object": "public_event",
+      "state": "published",
+      "title": "Aarhus Food Festival",
+      "description": "Street food and local produce.",
+      "url": "https://billetto.dk/e/aarhus-food-evt003?utm_source=Billetto+Advertising&utm_medium=Publisher&utm_campaign=External+Partner",
+      "image_link": "https://billetto.imgix.net/food.jpg",
+      "availability": true,
+      "organizer": { "id": 3, "name": "Aarhus Kommune" },
+      "minimum_price": { "amount": "0.0", "currency": "DKK" },
+      "categorisation": { "category": "food-drink", "category_localized": "Mad & Drikke", "subcategory": null, "subcategory_localized": null },
+      "type": "festival",
+      "location": {
+        "location_name": "Aarhus Ø, 8000 Aarhus, Danmark",
+        "address_line": "Aarhus Ø",
+        "city": "Aarhus",
+        "postal_code": "8000",
+        "macroregion": "Danmark",
+        "region": "Midtjylland",
+        "subregion": "Østjylland",
+        "country": "Danmark",
+        "country_code": "DK"
+      },
+      "startdate": "2026-08-15T10:00:00Z",
+      "enddate": "2026-08-16T18:00:00Z",
+      "organization": { "id": 1, "domain": "billetto.dk" }
+    }
+  ]
+}

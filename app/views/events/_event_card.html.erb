@@ -1,0 +1,9 @@
+<li id="event_<%= event.tid %>">
+  <h2><%= link_to event.title, event_path(event.tid) %></h2>
+  <p><%= event.starts_at&.to_fs(:long) %></p>
+  <% if event.image_url.present? %>
+    <img src="<%= event.image_url %>" alt="<%= event.title %>">
+  <% end %>
+  <p><%= event.description %></p>
+  <%= render "vote_panel", event: event, tally: tally %>
+</li>

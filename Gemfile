@@ -63,11 +63,10 @@ group :development do
   gem "web-console"
 end
 
-gem "rails_event_store", "~> 3.0", groups: [:development, :test]
-# rails_event_store-rspec was renamed to ruby_event_store-rspec upstream.
-# Installed straight from GitHub: the rubygems.org package for v2.0.1 contains a
-# .mutant.yml symlink that recent RubyGems refuses to install for security reasons.
-gem "ruby_event_store-rspec", git: "https://github.com/RailsEventStore/rails_event_store", tag: "v2.0.1", glob: "ruby_event_store-rspec/*.gemspec", groups: [:development, :test]
+gem "rails_event_store", "~> 3.0", groups: [ :development, :test ]
+# From GitHub, not rubygems.org: that package for v2.0.1 has a .mutant.yml
+# symlink recent RubyGems refuses to install.
+gem "ruby_event_store-rspec", git: "https://github.com/RailsEventStore/rails_event_store", tag: "v2.0.1", glob: "ruby_event_store-rspec/*.gemspec", groups: [ :development, :test ]
 gem "ruby_event_store-sidekiq_scheduler"
 
 gem "arkency-command_bus", "~> 0.4.1"
@@ -81,9 +80,9 @@ gem "typeid"
 
 gem "dotenv-rails", "~> 3.2"
 
-gem "rspec-rails", "~> 8.0", groups: [:development, :test]
-gem "factory_bot_rails", "~> 6.5", groups: [:development, :test]
-gem "faker", "~> 3.8", groups: [:development, :test]
+gem "rspec-rails", "~> 8.0", groups: [ :development, :test ]
+gem "factory_bot_rails", "~> 6.5", groups: [ :development, :test ]
+gem "faker", "~> 3.8", groups: [ :development, :test ]
 
 gem "capybara", "~> 3.40", group: :test
 gem "selenium-webdriver", "~> 4.46", group: :test

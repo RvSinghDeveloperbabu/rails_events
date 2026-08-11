@@ -1,0 +1,11 @@
+<% if clerk.user %>
+  <%= button_to "Like", event_vote_path(event.tid), params: { vote: { direction: "up" } }, method: :post %>
+  <%= button_to "Dislike", event_vote_path(event.tid), params: { vote: { direction: "down" } }, method: :post %>
+  <%= button_to "Remove vote", event_vote_path(event.tid), method: :delete %>
+<% else %>
+  <%= link_to "Sign in to vote", clerk.sign_in_url %>
+<% end %>
+<p>
+  Upvotes: <span data-testid="upvotes"><%= tally&.upvotes || 0 %></span>
+  Downvotes: <span data-testid="downvotes"><%= tally&.downvotes || 0 %></span>
+</p>

@@ -8,12 +8,16 @@ gem "propshaft"
 gem "pg", "~> 1.1"
 # Use the Puma web server [https://github.com/puma/puma]
 gem "puma", ">= 5.0"
+# Background job processor backed by Redis [https://github.com/sidekiq/sidekiq]
+gem "sidekiq"
 # Use JavaScript with ESM import maps [https://github.com/rails/importmap-rails]
 gem "importmap-rails"
 # Hotwire's SPA-like page accelerator [https://turbo.hotwired.dev]
 gem "turbo-rails"
 # Hotwire's modest JavaScript framework [https://stimulus.hotwired.dev]
 gem "stimulus-rails"
+# Utility-first CSS framework [https://github.com/rails/tailwindcss-rails]
+gem "tailwindcss-rails"
 # Build JSON APIs with ease [https://github.com/rails/jbuilder]
 gem "jbuilder"
 
@@ -60,17 +64,20 @@ group :development do
 end
 
 gem "rails_event_store", "~> 3.0", groups: [:development, :test]
+# rails_event_store-rspec was renamed to ruby_event_store-rspec upstream.
 # Installed straight from GitHub: the rubygems.org package for v2.0.1 contains a
 # .mutant.yml symlink that recent RubyGems refuses to install for security reasons.
-gem "rails_event_store-rspec", git: "https://github.com/RailsEventStore/rails_event_store", tag: "v2.0.1", glob: "ruby_event_store-rspec/*.gemspec", groups: [:development, :test]
 gem "ruby_event_store-rspec", git: "https://github.com/RailsEventStore/rails_event_store", tag: "v2.0.1", glob: "ruby_event_store-rspec/*.gemspec", groups: [:development, :test]
+gem "ruby_event_store-sidekiq_scheduler"
 
 gem "arkency-command_bus", "~> 0.4.1"
 
-gem "clerk-sdk-ruby", "~> 7.0"
+gem "clerk-sdk-ruby", "~> 7.0", require: "clerk"
 
 gem "faraday", "~> 2.14"
 gem "faraday-retry", "~> 2.4"
+
+gem "typeid"
 
 gem "dotenv-rails", "~> 3.2"
 
@@ -80,3 +87,7 @@ gem "faker", "~> 3.8", groups: [:development, :test]
 
 gem "capybara", "~> 3.40", group: :test
 gem "selenium-webdriver", "~> 4.46", group: :test
+gem "cuprite", group: :test
+gem "webmock", group: :test
+gem "shoulda-matchers", group: :test
+gem "simplecov", require: false, group: :test

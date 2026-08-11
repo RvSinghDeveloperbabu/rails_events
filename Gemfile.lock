@@ -1,10 +1,10 @@
 GIT
   remote: https://github.com/RailsEventStore/rails_event_store
-  revision: 013e88d58a264f5f6245576063219fa0bacc7533
-  tag: v2.0.1
+  revision: cc7e2b041bf2f735390ec5b05b5d47515ed80e8e
+  tag: v3.0.0
   glob: ruby_event_store-rspec/*.gemspec
   specs:
-    ruby_event_store-rspec (2.0.1)
+    ruby_event_store-rspec (3.0.0)
       rspec (~> 3.0)
 
 GEM
@@ -706,7 +706,7 @@ CHECKSUMS
   ruby_event_store (3.0.0) sha256=d00509ad82e512218a0cda68e6999ceca6bea004b3e70159af7c00aac4959d34
   ruby_event_store-active_record (3.0.0) sha256=b901d75ff7d6da45852765315496969a3a33540c26a4c56780c7417d3c6b1bbc
   ruby_event_store-browser (3.0.0) sha256=1bb9de08340ab0e355bf332c1edc2f9a95c359d68d78a995a20bef30bf4ff436
-  ruby_event_store-rspec (2.0.1)
+  ruby_event_store-rspec (3.0.0)
   ruby_event_store-sidekiq_scheduler (0.2.0) sha256=4b305b3561306e1c19c40dacd92bf871ba42626d54523857a2f72e5be0c088cd
   rubyzip (3.4.1) sha256=0a79e745b5c25872ebd148457df5665da8530ed8626c993b01457128f173ca02
   securerandom (0.4.1) sha256=cc5193d414a4341b6e225f0cb4446aceca8e50d5e1888743fac16987638ea0b1

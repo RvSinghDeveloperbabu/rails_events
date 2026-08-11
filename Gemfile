@@ -66,7 +66,7 @@ end
 gem "rails_event_store", "~> 3.0", groups: [ :development, :test ]
 # From GitHub, not rubygems.org: that package for v2.0.1 has a .mutant.yml
 # symlink recent RubyGems refuses to install.
-gem "ruby_event_store-rspec", git: "https://github.com/RailsEventStore/rails_event_store", tag: "v2.0.1", glob: "ruby_event_store-rspec/*.gemspec", groups: [ :development, :test ]
+gem "ruby_event_store-rspec", git: "https://github.com/RailsEventStore/rails_event_store", tag: "v3.0.0", glob: "ruby_event_store-rspec/*.gemspec", groups: [ :development, :test ]
 gem "ruby_event_store-sidekiq_scheduler"
 
 gem "arkency-command_bus", "~> 0.4.1"

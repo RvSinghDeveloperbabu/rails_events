@@ -85,7 +85,7 @@ gem "factory_bot_rails", "~> 6.5", groups: [ :development, :test ]
 gem "faker", "~> 3.8", groups: [ :development, :test ]
 
 gem "capybara", "~> 3.40", group: :test
-gem "selenium-webdriver", "~> 4.46", group: :test
+gem "selenium-webdriver", "~> 4.47", group: :test
 gem "cuprite", group: :test
 gem "webmock", group: :test
 gem "shoulda-matchers", group: :test

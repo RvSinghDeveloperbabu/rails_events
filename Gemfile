@@ -71,7 +71,7 @@ gem "ruby_event_store-sidekiq_scheduler"
 
 gem "arkency-command_bus", "~> 0.4.1"
 
-gem "clerk-sdk-ruby", "~> 7.0", require: "clerk"
+gem "clerk-sdk-ruby", "~> 8.0", require: "clerk"
 
 gem "faraday", "~> 2.14"
 gem "faraday-retry", "~> 2.4"
